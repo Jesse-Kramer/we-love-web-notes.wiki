@@ -26,7 +26,7 @@ Kaan werkt heel mooi samen met tekeningen en code. Zoals je kan zien komt het ec
 
 ### Bronnen:
 GitHub: https://github.com/KaanKalmi/  
-Live server: https://kaankalmi.github.io/Squad-page/
+Live server: https://kaankalmi.github.io/Squad-page/  
 Code: https://github.com/KaanKalmi/Squad-page/blob/da60df2632b3242d903f53356386de0bba23204c/styles/style.css#L114-L138
 
 ## Conclusie
