@@ -59,3 +59,12 @@ Ze heeft ook iets gemaakt voor Phantom. Een crypto wallet.
 **Toegankelijkheid**
 Ze wilt graag dat een website toegankelijk is want de gebruiker moet het kunnen gebruiken, en anders is het niet goed. Je kan dan dus niet trots op jezelf zijn.
 
+Ze gebruikt:
+* NodeJS & Typescript
+* Vercel
+* Sanity
+* Framer Motion
+
+Dingen die ze vaak wilt toepassen voor toegankelijkheid:
+* Focus state voor keyboard gebruikers
+* 
