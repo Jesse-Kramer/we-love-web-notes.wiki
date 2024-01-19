@@ -72,4 +72,13 @@ Dingen die ze vaak wilt toepassen voor toegankelijkheid:
 * Models
 * Kleur contrast
 * Lettergrootte
+* Lijnhoogte
+* Alt-text bij afbeeldingen
+* Semantische code
+
+Eventuele opties
+* Skip to content button
+* Prefere-reduced-motion
+* alle autoplay elementen pauzeerbaar zijn
+* zelf een screen reader gebruiken
 
