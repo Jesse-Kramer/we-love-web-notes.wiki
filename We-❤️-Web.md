@@ -67,4 +67,9 @@ Ze gebruikt:
 
 Dingen die ze vaak wilt toepassen voor toegankelijkheid:
 * Focus state voor keyboard gebruikers
-* Aria attributes (Aria label, 
+* Aria attributes (Aria label, etc)
+* Carousels
+* Models
+* Kleur contrast
+* Lettergrootte
+
