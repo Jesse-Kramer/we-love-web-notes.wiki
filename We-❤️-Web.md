@@ -31,6 +31,10 @@ Handig om een assistentie link ook in de navigatie te zetten.
 
 ## Aantekeningen We ❤️ Web van Yolijn van der kolk (24-11-2023)
 
+Een design system is een verzameling van herbruikbare componenten binnen een componentenbibliotheek, vergezeld van richtlijnen en gedeelde inzichten uit gebruikersonderzoek. Het volgt het estafettemodel, waarbij het begint met "Help wanted," dan overgaat naar "Community," vervolgens naar "Candidate," en uiteindelijk in de "Hall of Fame" terechtkomt.
+
+In de classbenaming wordt gebruikgemaakt van tokens, zoals bijvoorbeeld bij "feedback.invalid.red," waarbij de objecten worden aangeduid als "validity" en "color." Een vergelijkbaar voorbeeld is "color.red.500," waarbij de objecten worden aangegeven als "color" en "weight."
+
 ## Aantekeningen We ❤️ Web van Julia Miocene (15-12-2023)
 
 Julia Miocene heeft verteld over css Animaties. Zelf is ze actief als UX Engineer bij GitHub,  Google Developer Expert & Pure CSS animator. Ze is gespecialiseerd in webdesign, maar heeft ook veel ervaring met mobile design.
