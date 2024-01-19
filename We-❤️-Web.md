@@ -67,4 +67,4 @@ Ze gebruikt:
 
 Dingen die ze vaak wilt toepassen voor toegankelijkheid:
 * Focus state voor keyboard gebruikers
-* 
+* Aria attributes (Aria label, 
