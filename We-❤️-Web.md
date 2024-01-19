@@ -51,3 +51,9 @@ Handig om een assistentie link ook in de navigatie te zetten.
 * codepen.io/challenges
 
 ## Aantekeningen We ❤️ Web van Fenna de Wilde (19-01-2024)
+Creative front-end developer. Ook veel bezig met design. 
+Werkt nu bij bakken & baeck. Ze is er 2 jaar werkzaam, daarvoor woonde ze bij build in Amsterdam.
+
+Ze heeft ook iets gemaakt voor Phantom. Een crypto wallet.
+
+**Toegankelijkheid**
