@@ -57,3 +57,5 @@ Werkt nu bij bakken & baeck. Ze is er 2 jaar werkzaam, daarvoor woonde ze bij bu
 Ze heeft ook iets gemaakt voor Phantom. Een crypto wallet.
 
 **Toegankelijkheid**
+Ze wilt graag dat een website toegankelijk is want de gebruiker moet het kunnen gebruiken, en anders is het niet goed. Je kan dan dus niet trots op jezelf zijn.
+
