@@ -83,16 +83,164 @@ Eventuele opties
 * zelf een screen reader gebruiken
 
 ## Aantekeningen We ❤️ Web van Simon Riisnæs Dagfinrud (16-02-2024)
-N/A
+Computational design
+- Started with graphic design
+
+- What is it?: Creative thinking, supported by the computer
+  - Exploring a wider set of solutions to a problem, using the computer
+  - Creating tools
+
+**Cases**   
+1. Beyodepride  
+2. Soil sessions Oslo  
+3. Forma  
+4. House captain  
+5. Simon.com  
+6. Naive set  
+
+**Practicing: Making posters, etc**   
+1. You don’t have to specialize
+2. If an idea strikes you as “not right,” always consider why
+3. Think about your language
+4. The product is the idea, not just the output
+5. Collect your own references
+6. Stay weird (or consider becoming)
 
 ## Aantekeningen We ❤️ Web van Justus Sturkenboom (15-03-2024)
-N/A
+De authentieke manier van publiceren op het web
+
+**1998** - Hypertext garden
+
+**2007** - Digital gardening als opruimen/onkruid wieden
+
+**2015** - The Garden and The Stream
+  - Elke wandeling zorgt voor nieuwe paden
+  - Je stapt erin en het spoelt over je heen, je kan niet terug
+
+Het web voelt anders.
+
+De Streams worden gevuld met statements van mensen die algoritmisch gefiltered weer teruggestuurd wordt aan de mensen. Hebben mensen zoals Jef en Elan wel het beste met je voor?
+
+**Begin met tuinieren:**
+**Zes patronen voor succesvolle digitale gardening:**
+
+1. topografie boven tijdlijnen
+2. continue groei
+3. imperfectie en publiek leren
+4. speels, persoonlijk en experimenteel
+5. samenhang van grote diversiteit in inhoud
+6. onafhankelijk eigenaarschap
+
+**Het indieweb:** een beweging die streeft naar een onafhankelijk web
+
+**Hoe wordt je dan gevonden?**:  
+- COPE
+- PESOS
+- POSSE
+
+**How to indieweb?**
+
+1. Registreer een eigen domeinnaam
+2. Maak een eigen site en zet die online
+
+- basic op Github (gratis)
+- hosting provider (abonnement)
+- self-hosted
 
 ## Aantekeningen We ❤️ Web van Gwen Bogaert (26-04-2024)
-N/A
+**Is it a bug or a feature? Leren tijdens het programmeren**
+
+**Antimony Studio** - strategie design & development
+
+**Tech Stack**
+- Vue/Nuxt of React/Next of Wordpress
+- Patterns of Sanity of Prismic
+- Netlify of Vercel
+- Shopify
+- GSAP
+
+**Creative development**
+- Iemand met creatieve vrijheid
+
+**Case Studies**
+- **Chainzoku** - Interactieve raad
+  - Mobic scroll vs swipe
+  - GSAP draggable
+- **404** - leuke 404 elementen
+  - Performance
+  - Fake it till you make it
+- **Pearl** - Experimenteren = leren
+  - Shadows
+
+**IAAP**
+- Accessibility
+  - Vallen en opstaan
+  - Tijd voor experimenteren
+  - Contrast is accessible :)
+
+**Take aways**
+- Unieke uitdagingen
+- Samenwerkingen
+- Je leert iedere keer wat bij
 
 ## Aantekeningen We ❤️ Web van Sanne Swagerman (24-05-2024)
-N/A
+Afgestudeerde CMD  
+Werkt nu bij Spotify
+
+**Wat zou je kunnen doen?**
+Leuke dingen bijv.:
+- UI bouwen
+- Design systems
+- Prototypes
+- Internal tooling
+
+**Wat vind je belangrijk?**
+- Grootte
+- Remote
+- Soort bedrijf
+
+**Hoe zoek je een baan?**
+- Welke bedrijven vind je tof?
+- Welke producten gebruik je zelf graag?
+- Zorg voor een goed CV
+- Solliciteer bij meerdere bedrijven
+- Interviews: 
+  - CV screening
+  - Agency: gesprek
+  - Thuis programmeer opdracht
+  - Laatste ronde, bijv. meeloopdag
+
+**Interview**
+- Big Tech:
+  - CV screening
+  - Gesprek
+  - Live coding interview
+  - Laatste ronde bijv. live coding, system design, behavioral interview
+
+**Je eerste baan**
+- Wat is productief zijn? Tijd nemen = minder vaak oplossingen herzien
+
+**Studie vs werk**
+- Je bouwt voor echte gebruikers:
+  - Toegankelijkheid
+  - Vue library toegankelijk maken
+  - Gebruikers jouw product zien gebruiken
+
+**Meningen**
+- Omgaan met meningen
+- Negativiteit
+
+**Zelfstandigheid**
+- Criteria:
+  - Jij zorgt voor duidelijkheid
+  - Aangeven als je hulp nodig hebt
+
+**Software engineering gaat ook over**
+- Communiceren
+- Hulp vragen
+- Keuzes uitleggen
+
+[LinkedIn: Sanne Swagerman](https://www.linkedin.com/sanneswagerman)
 
 ## Aantekeningen We ❤️ Web van  Jad Joubran (14-06-2024)
 N/A
