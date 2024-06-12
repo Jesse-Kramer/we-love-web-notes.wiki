@@ -82,3 +82,18 @@ Eventuele opties
 * alle autoplay elementen pauzeerbaar zijn
 * zelf een screen reader gebruiken
 
+## Aantekeningen We ❤️ Web van Simon Riisnæs Dagfinrud (16-02-2024)
+N/A
+
+## Aantekeningen We ❤️ Web van Justus Sturkenboom (15-03-2024)
+N/A
+
+## Aantekeningen We ❤️ Web van Gwen Bogaert (26-04-2024)
+N/A
+
+## Aantekeningen We ❤️ Web van Sanne Swagerman (24-05-2024)
+N/A
+
+## Aantekeningen We ❤️ Web van  Jad Joubran (14-06-2024)
+N/A
+
